@@ -30,9 +30,35 @@ development and data-driven marketing.
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
-## 🌐 Demo projects
-Pet shop · Beauty clinic · Car service · Job portal · Gym · Builders · Ecommerce
-→ [See our work](https://businessdesignz.uk/our-work/)
+## 🚀 Our Work
+
+### 🌐 Web Development & Design
+| Project | Type | Live demo |
+|---|---|---|
+| Pet Shop | Ecommerce / WordPress | [View](https://businessdesignz.com/demo/pet_shop/) |
+| Beauty Parlour | Business website | [View](https://businessdesignz.com/demo/beauty_parlour/) |
+| Beauty Clinic | Business website | [View](https://businessdesignz.com/demo/beauty_clinic/) |
+| Car Service | Service website | [View](https://www.businessdesignz.com/demo/car_service/) |
+| Mobile Repair | Service website | [View](https://www.businessdesignz.com/demo/mobile_repair/) |
+| Job Portal | Custom PHP portal | [View](https://www.businessdesignz.com/demo/job_portal/) |
+| Builders | Business website | [View](https://www.businessdesignz.com/demo/builders/#home) |
+| Gym | Business website | [View](https://www.businessdesignz.com/demo/Gym/) |
+| Ecommerce | Online store | [View](https://www.businessdesignz.com/demo/ecommerce/) |
+| Mystical Astrology | Business website | [View](https://businessdesignz.com/demo/mystical_astrology/) |
+
+### 🎨 Logo & Graphic Design
+Brand identities, logos, posters and social media creatives.
+→ [View the full gallery](https://businessdesignz.uk/our-work/)
+
+### 📈 Digital Marketing
+SEO, Google Business Profile (GMB), PPC and social media campaigns.
+→ [Read client reviews](https://businessdesignz.uk/review/)
+
+## 🤝 Find us on other platforms
+[![Freelancer](https://img.shields.io/badge/Freelancer-29B2EF?logo=freelancer&logoColor=white)](YOUR_FREELANCER_PROFILE_URL)
+[![Truelancer](https://img.shields.io/badge/Truelancer-1A73E8?logoColor=white)](YOUR_TRUELANCER_PROFILE_URL)
+[![Clutch](https://img.shields.io/badge/Clutch-17313B?logoColor=white)](https://clutch.co/profile/business-designz)
+[![GoodFirms](https://img.shields.io/badge/GoodFirms-0F9D58?logoColor=white)](https://www.goodfirms.co/company/business-designz)
 
 ## 📬 Get in touch
 - 🌍 https://businessdesignz.uk
